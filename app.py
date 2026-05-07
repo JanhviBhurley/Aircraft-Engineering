@@ -1,7 +1,13 @@
 import streamlit as st
 from PIL import Image
 import base64
+from pathlib import Path
 
+# Get current folder
+BASE_DIR = Path(__file__).parent
+
+# Image path
+background_image_path = BASE_DIR / "data" / "UI.jpeg"
 # ===================== PAGE CONFIG =====================
 st.set_page_config(page_title="Aircraft Maintenance App", layout="wide")
 
